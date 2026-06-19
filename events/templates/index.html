@@ -711,18 +711,90 @@
             100% { transform: rotate(360deg); }
         }
 
+        /* Mobile & Tablet Responsiveness Overrides */
         @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 2rem;
-            }
             .nav-container {
-                padding: 1rem;
+                padding: 0.8rem 1rem;
+            }
+            .logo {
+                font-size: 1.4rem;
+            }
+            .btn {
+                padding: 0.5rem 1rem;
+                font-size: 0.88rem;
+            }
+            .user-pill {
+                padding: 0.35rem 0.75rem;
+                font-size: 0.85rem;
+            }
+            main {
+                padding: 1.25rem 1rem;
+            }
+            .hero {
+                padding: 1.75rem 1.25rem;
+                margin-bottom: 2rem;
+                text-align: center;
+            }
+            .hero h1 {
+                font-size: 1.85rem;
+            }
+            .hero p {
+                font-size: 0.95rem;
             }
             .controls {
                 flex-direction: column;
                 align-items: stretch;
+                gap: 0.75rem;
             }
             .tabs {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                width: 100%;
+                text-align: center;
+            }
+            .tab-btn {
+                padding: 0.5rem;
+                width: 100%;
+            }
+            #btn-organize {
+                width: 100%;
+                justify-content: center;
+            }
+            .events-grid {
+                grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+                gap: 1rem;
+            }
+            .modal-content {
+                padding: 1.25rem;
+                width: 95%;
+            }
+            .modal-title {
+                font-size: 1.35rem;
+                margin-bottom: 1rem;
+            }
+            .toast-container {
+                left: 1rem;
+                right: 1rem;
+                bottom: 1rem;
+            }
+            .toast {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 0.75rem;
+                text-align: center;
+            }
+            .nav-menu {
+                width: 100%;
+                justify-content: center;
+            }
+            .user-pill {
+                flex-grow: 1;
                 justify-content: center;
             }
         }
